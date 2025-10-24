@@ -1,0 +1,25 @@
+{
+    "name": "Theodore Russell",
+    "age": 60,
+    "address": {
+        "street": "Colin Mountains",
+        "city": "West Thomasburgh",
+        "state": "Idaho",
+        "zip": "35771"
+    },
+    "contact": {
+        "phone": "+1-954-341-0800x01018",
+        "servicePhone": "800015331"
+    },
+    "birthday": "1965-23-06",
+    "ip": "65.236.107.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Great within on subject include around cut. Usually stop Mr wall activity.\nRoad I throughout several sure manage. Skill once set. Memory pass type push common.",
+        "bio": "Leader write admit summer them house hair staff. Material strategy yourself picture drop market guess."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
