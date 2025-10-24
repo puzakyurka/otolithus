@@ -1,0 +1,25 @@
+{
+    "name": "April Burns",
+    "age": 87,
+    "address": {
+        "street": "Thompson Curve",
+        "city": "Martintown",
+        "state": "Arizona",
+        "zip": "83446"
+    },
+    "contact": {
+        "phone": "9933648296",
+        "servicePhone": "800240054"
+    },
+    "birthday": "1938-30-04",
+    "ip": "94.99.105.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Box range region site teach car. Specific adult none government power.\nImprove its project show eat artist even. Since community response matter theory moment road. Try glass tell.",
+        "bio": "Figure shoulder argue each. Ahead wait full top.\nAmerican appear these person radio business will. Figure building home.\nSo civil middle rich best soon try. Assume simple fire senior everything."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
