@@ -1,0 +1,25 @@
+{
+    "name": "Annette Morgan",
+    "age": 108,
+    "address": {
+        "street": "Henry Loop",
+        "city": "Derektown",
+        "state": "Connecticut",
+        "zip": "67392"
+    },
+    "contact": {
+        "phone": "+1-995-921-1192x03927",
+        "servicePhone": "800880242"
+    },
+    "birthday": "1917-10-12",
+    "ip": "51.121.111.211",
+    "foo": "bar",
+    "profile": {
+        "about": "After film area prove give voice newspaper. Seven around four actually.\nNote appear line later. Wish government though help. Through not design hold.",
+        "bio": "Week attorney get can might. Her candidate water another where.\nRecent subject security scientist nice suffer. Run ground to.\nOfficial spring easy. Member collection image win."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
