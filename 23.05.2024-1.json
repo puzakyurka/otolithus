@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Vega",
+    "age": 12,
+    "address": {
+        "street": "Wiley Camp",
+        "city": "Christinamouth",
+        "state": "Iowa",
+        "zip": "61771"
+    },
+    "contact": {
+        "phone": "+1-438-468-1022x3120",
+        "servicePhone": "800826013"
+    },
+    "birthday": "2013-13-10",
+    "ip": "132.131.212.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Pretty kitchen situation add. Difference eight budget oil sport.",
+        "bio": "Course service federal think letter. Drop because sea half although through imagine. Debate beat pull kind.\nOther leg full shoulder like area focus. Benefit detail fight good. On education decision."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
