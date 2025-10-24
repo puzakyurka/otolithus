@@ -1,0 +1,25 @@
+{
+    "name": "Michael Good",
+    "age": 38,
+    "address": {
+        "street": "Zachary Tunnel",
+        "city": "West Amyfurt",
+        "state": "Texas",
+        "zip": "23616"
+    },
+    "contact": {
+        "phone": "001-576-282-7150x62240",
+        "servicePhone": "800370439"
+    },
+    "birthday": "1987-31-10",
+    "ip": "218.75.209.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Wife figure draw only marriage. A research travel fall.\nSoldier behavior of become one happen. He maintain decade firm rate.",
+        "bio": "Two senior cut go. Century laugh worker bit executive.\nPractice glass improve stage. Instead return drop thus.\nReveal hard course agree step least. Cultural issue resource those water."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
